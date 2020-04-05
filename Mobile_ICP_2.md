@@ -23,14 +23,17 @@ Code:
 
 Workflow:
 1. The initial page will look like the following after opening the app
+
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP2/Screenshots/c5.PNG) 
 
 2. After entering all the details
+
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP2/Screenshots/c6.PNG) 
 
 
 
 3.Order details through the Gmail
+
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP2/Screenshots/c7.PNG)
  
 
@@ -38,14 +41,17 @@ Workflow:
 
 
 4. Sending the Order details through Gmail.
+
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP2/Screenshots/c8.PNG)
  
 
 
 5. Received Email.
+
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP2/Screenshots/c10.PNG)
  
 6. Order summary details
+
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP2/Screenshots/c9.PNG)
 
  

@@ -16,7 +16,6 @@
 3.When we click on Employee details and enter the employee details and save it. 
 
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP5/Documentation/Screenshots/s3.PNG)
- 
 
 
 4. when we click on search the entered details will be displayed.

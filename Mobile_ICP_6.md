@@ -4,4 +4,4 @@ if there it doesn't understand any particular question it will answer I couldn't
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP6/Screenshots/1.jpg)
 
 
-![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP6/Screenshots/2jpg)
+![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP6/Screenshots/2.jpg)

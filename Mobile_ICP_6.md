@@ -1,4 +1,5 @@
-Work Flow:
+**Work Flow:**
+
 While Tapping the mike and Speaking the assistant will answer our perspective questions.
 
 ![](https://github.com/manaswinivedula/Mobile_programming/blob/master/MICP6/Screenshots/1.jpg)
